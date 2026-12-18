@@ -1,0 +1,28 @@
+parameters:
+    level: 8
+    treatPhpDocTypesAsCertain: false
+    ignoreErrors:
+        # PHPStan 1.12 nie zna klasy Pdo\Mysql z PHP 8.4.
+        -
+            message: '#^Access to undefined constant Pdo\\Mysql::ATTR_INIT_COMMAND\.$#'
+            path: sky/core/db.php
+    paths:
+        - src/Tipi
+        - sky/core/cache
+        - sky/core/registry
+        - sky/core/db.php
+        - sky/core/api.php
+        - sky/core/wind.php
+        - sky/core/contentbuilder.php
+        - sky/core/head.php
+        - sky/core/seo.php
+        - tests/Unit
+    excludePaths:
+        - vendor
+    bootstrapFiles:
+        - tests/phpstan/bootstrap.php
+        - sky/core/functions.php
+        - sky/core/admin_url.php
+
+includes:
+    - phpstan-baseline.neon

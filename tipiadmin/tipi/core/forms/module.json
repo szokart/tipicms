@@ -1,0 +1,12 @@
+{
+    "schema": 1,
+    "name": "forms",
+    "display_name": "Formularze",
+    "description": "Konfiguracja formularzy zapytań ofertowych w ustawieniach TIPIcms.",
+    "version": "1.0.0",
+    "requires": {
+        "tipicms": ">=3.8.0",
+        "php": ">=8.4",
+        "extensions": ["mbstring"]
+    }
+}

@@ -1,0 +1,57 @@
+{
+    "name": "tipicms/tipicms",
+    "description": "TIPIcms is a Polish CMS by SzokArt (not TypiCMS/Laravel). GPL-3.0-or-later. https://tipicms.pl/",
+    "type": "project",
+    "license": "GPL-3.0-or-later",
+    "require": {
+        "php": ">=8.4",
+        "monolog/monolog": "^3.0",
+        "guzzlehttp/guzzle": "^7.17.4",
+        "phpmailer/phpmailer": "^7.4",
+        "league/flysystem": "^3.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5.62",
+        "phpstan/phpstan": "^1.0",
+        "squizlabs/php_codesniffer": "^3.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Tipi\\Core\\": "src/Tipi/Core/",
+            "Tipi\\Cache\\": "src/Tipi/Cache/",
+            "Tipi\\Admin\\": "src/Tipi/Admin/",
+            "Tipi\\Module\\": "src/Tipi/Module/",
+            "Tipi\\Media\\": "src/Tipi/Media/",
+            "Tipi\\Security\\": "src/Tipi/Security/",
+            "Tipi\\Api\\": "src/Tipi/Api/",
+            "Tipi\\": "sky/core/Tipi/"
+        },
+        "files": [
+            "sky/core/functions.php",
+            "src/Tipi/Core/legacy_autoload_register.php"
+        ]
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "wcag": "php sky/cli/wcag32.php --check --with-phpunit",
+        "stan": "phpstan analyse --memory-limit=512M",
+        "cs": "phpcs",
+        "post-install-cmd": [
+            "@php -r \"file_exists('cache') || mkdir('cache', 0755, true);\""
+        ]
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true,
+        "allow-plugins": {
+            "composer/installers": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

@@ -1,0 +1,103 @@
+.tipi-lightbox {
+  width: min(1120px, calc(100vw - 32px));
+  max-width: none;
+  max-height: calc(100vh - 32px);
+  padding: 0;
+  overflow: visible;
+  color: #fff;
+  background: transparent;
+  border: 0;
+}
+
+.tipi-lightbox::backdrop {
+  background: rgba(0, 0, 0, .88);
+}
+
+.tipi-lightbox[open] {
+  display: grid;
+  grid-template-columns: 52px minmax(0, 1fr) 52px;
+  align-items: center;
+}
+
+.tipi-lightbox figure {
+  min-width: 0;
+  margin: 0;
+  text-align: center;
+}
+
+.tipi-lightbox img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  max-height: calc(100vh - 110px);
+  margin: 0 auto;
+  object-fit: contain;
+  background: #111;
+}
+
+.tipi-lightbox figcaption {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  min-height: 34px;
+  padding-top: 10px;
+  font-size: 14px;
+  line-height: 1.4;
+  text-align: left;
+}
+
+.tipi-lightbox button {
+  color: #fff;
+  background: rgba(0, 0, 0, .45);
+  border: 0;
+  cursor: pointer;
+}
+
+.tipi-lightbox-prev,
+.tipi-lightbox-next {
+  display: none;
+  width: 44px;
+  height: 64px;
+  font-size: 48px;
+  line-height: 1;
+}
+
+.tipi-lightbox.has-navigation .tipi-lightbox-prev,
+.tipi-lightbox.has-navigation .tipi-lightbox-next {
+  display: block;
+}
+
+.tipi-lightbox-close {
+  position: absolute;
+  top: -8px;
+  right: 0;
+  z-index: 1;
+  width: 44px;
+  height: 44px;
+  font-size: 34px;
+  line-height: 1;
+}
+
+@media (max-width: 640px) {
+  .tipi-lightbox {
+    width: calc(100vw - 16px);
+  }
+
+  .tipi-lightbox[open] {
+    grid-template-columns: 38px minmax(0, 1fr) 38px;
+  }
+
+  .tipi-lightbox-prev,
+  .tipi-lightbox-next {
+    width: 36px;
+    font-size: 38px;
+  }
+}
+
+.tipi-cookie-banner {
+  transition: opacity .2s ease;
+}
+
+.tipi-cookie-banner.is-hiding {
+  opacity: 0;
+}

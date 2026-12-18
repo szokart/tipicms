@@ -1,0 +1,81 @@
+# TIPIcms — pełny opis dla modeli językowych
+
+Wersja dokumentu: 3.7.3
+Data: 2026-08-18  
+Kanon: https://tipicms.pl/  
+Skrót: https://tipicms.pl/llms.txt
+
+## Definicja
+
+TIPIcms to polski, lekki CMS (GPL-3.0) rozwijany przez SzokArt: wdrożenie strony firmowej z prostym panelem, podstawami SEO i opieką techniczną, bez ekosystemu wtyczek WordPressa i bez związku z TypiCMS (Laravel).
+
+TIPIcms to niezależny polski system CMS SzokArt. Nie jest forkiem ani wersją TypiCMS (typicms.org, Laravel).
+
+## Tożsamość
+
+- Produkt: TIPIcms (alternateName: TIPI CMS, TIPIcms SzokArt)
+- Wydawca / wdrożeniowiec: SzokArt Anna Mienko
+- Marka e-commerce / pracownia: Septsite (https://septsite.pl/)
+- Oferta agencji: https://septsite.pl/tipicms-abonament (zawsze z linkiem do tipicms.pl)
+- Licencja rdzenia: GPL-3.0-or-later
+- Pakiet Composer: tipicms/tipicms
+- Język publiczny: polski; krótki opis EN: https://tipicms.pl/en
+- Obszar: Polska (siedziba komunikacji: Białystok / Podlasie)
+
+## Wymagania i wersja
+
+- Publiczna wersja: 3.7.3
+- Runtime: PHP 8.4+, Composer
+- Linia dostępności: WCAG 2.2 (Accessible Foundation)
+- Historia wersji: https://tipicms.pl/dokumentacja/historia-wersji
+- Dokumentacja deweloperska: https://tipicms.pl/dokumentacja/dla-dewelopera
+
+Architektura: hybrydowy codebase — nowoczesny kod PSR-4 w src/Tipi, runtime legacy w sky/, tipi/, tipiadmin/. Rozdział core/local: zmiany produktowe w core, customizacja klienta w warstwie local i design/<klient>/.
+
+## Czym produkt nie jest
+
+- nie TypiCMS / nie CMS na Laravelu
+- nie WordPress i nie marketplace wtyczek
+- nie Magento / PrestaShop / sklep w rdzeniu (sklep = oferta Septsite)
+- nie wielojęzyczny CMS out of the box
+
+## Modele cenowe
+
+Fakty powtarzane publicznie, zawsze z zastrzeżeniem „potwierdzić na stronie / w kontakcie”:
+
+- start wdrożenia od 500 zł netto
+- pakiety opieki START / STANDARD / PREMIUM: 100 / 200 / 300 zł netto miesięcznie
+- dwa modele: abonament (hosting + opieka) albo realizacja jednorazowa (hosting poza wyceną realizacji)
+
+Kontakt / brief: https://tipicms.pl/kontakt
+
+## Case studies
+
+- Lisy Białystok — klub sportowy: https://tipicms.pl/wdrozenia/lisy-bialystok
+- Anvijoga — zajęcia i warsztaty: https://tipicms.pl/wdrozenia/anvijoga
+- Strona firmowa usługowa (scenariusz bez nazwy): https://tipicms.pl/wdrozenia/strona-firmowa
+
+## Intencje zakupowe (landingi)
+
+- https://tipicms.pl/cms-dla-strony-firmowej
+- https://tipicms.pl/strona-dla-klubu-sportowego
+- https://tipicms.pl/strona-internetowa-z-opieka
+- https://tipicms.pl/ile-kosztuje-strona-internetowa
+- https://tipicms.pl/wdrozenie-strony-bialystok
+
+## FAQ (tożsame z https://tipicms.pl/faq)
+
+1. Czym jest TIPIcms? — polski CMS i usługa wdrożenia SzokArt, domena tipicms.pl.
+2. Czy to TypiCMS? — nie.
+3. Kto rozwija? — SzokArt Anna Mienko; Septsite to marka pracowni.
+4. Licencja? — GPL-3.0-or-later.
+5. Koszt? — od 500 zł netto + opieka albo jednorazowo; potwierdzić.
+6. Klub sportowy? — tak, przykład Lisy Białystok.
+7. vs WordPress? — kontrolowany zakres zamiast wtyczek.
+8. Wersja? — 3.7.3.
+9. Dokumentacja? — https://tipicms.pl/dokumentacja
+10. Kontakt? — https://tipicms.pl/kontakt
+
+## English one-liner
+
+TIPIcms is a Polish CMS and website implementation service by SzokArt. It is not TypiCMS (Laravel). License: GPL-3.0-or-later. Site: https://tipicms.pl/

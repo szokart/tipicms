@@ -1,0 +1,13 @@
+<IfModule mod_rewrite.c>
+RewriteEngine On
+
+# Logi panelu i dawny uploader CKEditora (usuniety w 3.5.0)
+RewriteRule ^logs(/|$) - [F,L,NC]
+RewriteRule ^panel/plugins/ckeditor/plugins/imageuploader/.*\.php(/|$) - [F,L,NC]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ /tipiadmin/index.php/$1 [L]
+</IfModule>
+
+DirectoryIndex index.php

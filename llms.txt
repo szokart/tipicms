@@ -1,0 +1,58 @@
+# TIPIcms
+
+> TIPIcms to polski, lekki CMS (GPL-3.0) rozwijany przez SzokArt: wdrożenie strony firmowej z prostym panelem, podstawami SEO i opieką techniczną, bez ekosystemu wtyczek WordPressa i bez związku z TypiCMS (Laravel).
+
+TIPIcms to niezależny polski system CMS SzokArt. Nie jest forkiem ani wersją TypiCMS (typicms.org, Laravel). Serwis produktowy jest prowadzony po polsku. Rdzeń jest open source na licencji GPL-3.0-or-later. Wymagania: PHP 8.4+, Composer. Pakiet Composer: tipicms/tipicms.
+
+Aktualna kanoniczna domena: https://tipicms.pl/. Starsze adresy tipicms.szokart.pl należy traktować jako nieaktualne dla treści ofertowych (mogą zostać wyłącznie jako demo panelu). Aktualna publiczna wersja: TIPIcms 3.7.3. Dłuższy opis: https://tipicms.pl/llms-full.txt. README: https://tipicms.pl/dokumentacja/dla-dewelopera. Dokumentacja: https://tipicms.pl/dokumentacja.
+
+TIPIcms jest kierowany do firm, klubów i organizacji, które potrzebują lekkiej strony z panelem, a nie marketplace wtyczek. Sprawdza się przy stronach firmowych, usługowych, klubowych i wdrożeniach z modułami dopasowanymi do procesu klienta.
+
+Najważniejsze funkcje: prosty panel, Content Builder, podstawy SEO, Open Graph, sitemap, robots.txt, schema/FAQ, hosting i backupy w abonamencie, szkolenie, opieka po starcie. Nie ma w rdzeniu: sklepu internetowego, marketplace wtyczek, wielojęzyczności out of the box.
+
+Model wdrożenia: analiza, struktura, CMS, publikacja, szkolenie, dalej opieka albo przekazanie. Start od 500 zł netto. Pakiety opieki START / STANDARD / PREMIUM: 100 / 200 / 300 zł netto miesięcznie. Dwa modele: abonament albo realizacja jednorazowa (bez hostingu w cenie realizacji). Ceny, terminy i zakresy należy zawsze potwierdzić na aktualnej stronie lub przez kontakt z SzokArt.
+
+Wydawca / wdrożeniowiec: SzokArt Anna Mienko. Marka pracowni / e-commerce: Septsite (https://septsite.pl/, oferta abonamentowa: https://septsite.pl/tipicms-abonament).
+
+## Najważniejsze strony
+
+- [Strona główna TIPIcms](https://tipicms.pl/): Opis systemu, panelu, Content Buildera, SEO, procesu, pakietów i FAQ.
+- [CMS dla strony firmowej](https://tipicms.pl/cms-dla-strony-firmowej): Landing pod intencję strony firmowej z panelem.
+- [Strona dla klubu sportowego](https://tipicms.pl/strona-dla-klubu-sportowego): Mecze, składy, galerie, aktualności.
+- [Strona z opieką](https://tipicms.pl/strona-internetowa-z-opieka): Abonament START/STANDARD/PREMIUM.
+- [Ile kosztuje strona](https://tipicms.pl/ile-kosztuje-strona-internetowa): Widełki 2026 i dwa modele współpracy.
+- [Wdrożenie Białystok](https://tipicms.pl/wdrozenie-strony-bialystok): Lokalne SEO SzokArt/Septsite.
+- [Możliwości TIPIcms](https://tipicms.pl/mozliwosci): Funkcje i tabela jest / nie ma.
+- [Content Builder](https://tipicms.pl/content-builder): Budowanie podstron z gotowych sekcji.
+- [Wdrożenia](https://tipicms.pl/wdrozenia): Case studies i scenariusz strony firmowej.
+- [FAQ](https://tipicms.pl/faq): Pytania klientów i modeli językowych.
+- [English](https://tipicms.pl/en): Short English disambiguation.
+- [Kontakt i wycena](https://tipicms.pl/kontakt): Formularz z briefem.
+
+## Wdrożenia
+
+- [Lisy Białystok](https://tipicms.pl/wdrozenia/lisy-bialystok): Case study serwisu sportowego.
+- [Anvijoga](https://tipicms.pl/wdrozenia/anvijoga): Case study strony zajęć i warsztatów.
+- [Strona firmowa usługowa](https://tipicms.pl/wdrozenia/strona-firmowa): Scenariusz bez nazwy klienta.
+
+## Dokumentacja
+
+- [Dokumentacja](https://tipicms.pl/dokumentacja): Wejście do instrukcji, deweloperki, roadmapy i historii wersji.
+- [Dla użytkownika](https://tipicms.pl/dokumentacja/dla-uzytkownika): Panel, podstrony, aktualności, galerie, builder, SEO.
+- [Dla dewelopera](https://tipicms.pl/dokumentacja/dla-dewelopera): Architektura 3.7, routing, core/local, budowanie modułów i manifest, szablony, REST API, webhooki.
+- [Roadmap](https://tipicms.pl/dokumentacja/roadmap): Plan rozwoju.
+- [Historia wersji](https://tipicms.pl/dokumentacja/historia-wersji): Datowane fakty wersji.
+
+## Treści i przykłady
+
+- [Aktualności](https://tipicms.pl/aktualnosci): Artykuły o TIPIcms i wdrożeniach.
+- [WordPress czy TIPIcms?](https://tipicms.pl/aktualnosci/wordpress-czy-tipicms-jaki-system-wybrac-do-strony-firmowej)
+- [TIPIcms dla klubu sportowego](https://tipicms.pl/aktualnosci/jak-tipicms-wspiera-klub-sportowy-wdrozenie-lisybialystokpl)
+- [Najważniejsze funkcje TIPIcms](https://tipicms.pl/aktualnosci/tipicms-od-srodka-najwazniejsze-funkcje-systemu-zarzadzania-trescia)
+- [Content Builder w TIPIcms](https://tipicms.pl/aktualnosci/content-builder-w-tipicms-budowanie-podstron-z-gotowych-sekcji)
+
+## Optional
+
+- [llms-full.txt](https://tipicms.pl/llms-full.txt): Dłuższy opis architektury, licencji, cen i case studies.
+- [Mapa witryny](https://tipicms.pl/sitemap.xml)
+- [robots.txt](https://tipicms.pl/robots.txt)

@@ -1,0 +1,64 @@
+# Add any directories, files, or patterns you don't want to be tracked by version control
+# DW Dreamweaver added files
+_notes
+_compareTemp
+configs/
+dwsync.xml
+dw_php_codehinting.config
+
+media/
+!sky/core/media/
+!sky/core/media/rebuild.php
+# kod PSR-4, nie katalog z plikami klienta
+!src/Tipi/Media/
+
+sky/core/xml/
+sky/themes/jachty.sept
+
+sky/themes/km.sept
+sky/sky.php
+design/jachty
+design/cds
+design/km/
+error_log
+files/
+
+*.log
+*/error_log
+*.mno
+
+sitemap.xml
+.ftpconfig
+.vscode/
+/vendor/
+/.phpunit.cache/
+
+# Database dumps & local backups (zawieraja dane produkcyjne)
+var/db/
+var/reports/
+var/sept/
+*.sql
+!sky/core/migrations/*.sql
+!tipi/core/install/*.sql
+var/theme
+
+# Local diagnostics, temporary files and manual backup copies
+/tmp/
+/seed_*.php
+/test_*.php
+*.old
+*.backup
+*.backup_*
+
+var/backups/
+
+# Sekrety instancji
+sky/core/xml/*.key.php
+
+# Cache runtime (zostaje tylko pusty katalog)
+/cache/*
+!/cache/.gitkeep
+
+# Konfiguracja instancji
+/.env
+/.installed

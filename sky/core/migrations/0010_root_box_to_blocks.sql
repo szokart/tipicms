@@ -1,0 +1,6 @@
+-- ============================================================================
+-- TIPIcms migration: 0010_root_box_to_blocks
+-- Version: 2.4.3
+-- Purpose: Historyczny marker soft-merge root_box -> blocks przed 3.1.0.
+-- TIPIcms 3.1.0 nie utrzymuje juz runtime fallbacku ani skryptu root_box.
+-- ============================================================================

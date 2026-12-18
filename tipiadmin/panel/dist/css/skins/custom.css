@@ -1,0 +1,126 @@
+#calendar{ border:1px solid #ccc; position:relative; }
+
+/* Nawigacja panelu nie powinna dziedziczyc podkreslen linkow z Bootstrapa. */
+.sidebar-menu a,
+.sidebar-menu a:hover,
+.sidebar-menu a:focus,
+.sidebar-menu a:active {
+	text-decoration: none !important;
+}
+
+/* Komunikaty systemowe: czytelny przycisk zamkniecia po prawej stronie. */
+.alert-dismissible {
+	position: relative;
+	padding-right: 3.5rem;
+}
+
+.alert-dismissible .tipi-alert-close {
+	position: absolute;
+	top: 50%;
+	right: 1rem;
+	transform: translateY(-50%);
+	filter: none;
+	opacity: .7;
+}
+
+.alert-dismissible .tipi-alert-close:hover,
+.alert-dismissible .tipi-alert-close:focus {
+	opacity: 1;
+}
+
+/* Bootstrap 5 ustawia ciemny tekst dla btn-info; w kolumnie Edytuj ma byc bialy. */
+.sites-edit-action .btn-info,
+.sites-edit-action .btn-info:hover,
+.sites-edit-action .btn-info:focus,
+.sites-edit-action .btn-info:active {
+	color: #fff;
+}
+
+#calendar .rightarrow,
+#calendar .leftarrow{ font-size:20px; position:absolute; border:1px solid #ccc; padding:5px; background:#fff; cursor:pointer; }
+#calendar .rightarrow{  right:-15px; top:9%;  }
+#calendar .leftarrow{  left:-15px; top:9%;  }
+.tabela-umow th, .tabela-umow td{ text-align:center; border-right:1px solid #ccc; }
+.tabela-umow th:last-child, .tabela-umow td:last-child{ border-right:0; }
+.tabela-umow > thead > tr > th span{ font-weight:normal; font-size:12px; }
+.tabela-umow > tbody > tr > td { width:14.28%; min-height:100px; }
+.tabela-umow > tbody > tr > td a{ display:block; width:96%; margin-left:2%; float:left; height:28px; background:#5096AF; border-radius:5px; margin-bottom:2px; color:#fff; line-height:28px; }
+.tabela-umow > tbody > tr > td .emptytd{ height:220px; width:100%; }
+
+
+
+.tabela-umow > tbody > tr > td a:hover{ background:#005BA1; }
+
+.tabela-umow > tbody > tr > td a.btn-success{ background:#008d4c; height:auto !important;}
+.tabela-umow > tbody > tr > td a.btn-success:hover{ background:#449d44;}
+
+.tabela-umow > tbody > tr > td a.btn-danger{ background:#dd4b39; height:auto !important;}
+.tabela-umow > tbody > tr > td a.btn-danger:hover{ background:#d73925;}
+
+
+.tabela-umow > tbody > tr > td .modal-header{ float:left; width:100%;}
+.tabela-umow > tbody > tr > td .formusun{ margin-top:30px; float:left; width:100%; }
+
+.tabela-umow > thead > tr > th .usundzien{ padding:5px 10px; clear:both; margin:5px; }
+
+.tabela-umow > tbody > tr > td .urlgodz{ display:block; width:96%; margin-left:2%; float:left; height:28px; background: #C8C8C8  ; border-radius:5px; margin-bottom:2px; color:#fff; line-height:28px; }
+
+.tabela-umow > tbody > tr > td .wizyta{ /* Permalink - use to edit and share this gradient: http://colorzilla.com/gradient-editor/#959595+0,0d0d0d+46,010101+50,0a0a0a+53,4e4e4e+76,383838+87,1b1b1b+100;Black+Gloss+Pipe */
+background: #959595; /* Old browsers */
+background: -moz-linear-gradient(top, #959595 0%, #0d0d0d 46%, #010101 50%, #0a0a0a 53%, #4e4e4e 76%, #383838 87%, #1b1b1b 100%); /* FF3.6-15 */
+background: -webkit-linear-gradient(top, #959595 0%,#0d0d0d 46%,#010101 50%,#0a0a0a 53%,#4e4e4e 76%,#383838 87%,#1b1b1b 100%); /* Chrome10-25,Safari5.1-6 */
+background: linear-gradient(to bottom, #959595 0%,#0d0d0d 46%,#010101 50%,#0a0a0a 53%,#4e4e4e 76%,#383838 87%,#1b1b1b 100%); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#959595', endColorstr='#1b1b1b',GradientType=0 ); /* IE6-9 */ }
+
+
+
+.tabela-umow > tbody > tr > td .boxum{ display:block; width:96%; margin-left:2%; float:left; height:28px; border-radius:5px; margin-bottom:2px; color:#fff; line-height:28px; }
+.tabela-umow > tbody > tr > td span.boxum:hover{
+border:2px solid #333;
+box-sizing: border-box;
+-moz-box-sizing: border-box;
+-webkit-box-sizing: border-box;
+}
+
+.tabela-umow > tbody > tr > td span .btn{ margin:0 0 0 10px !important; padding:2px 8px; }
+
+
+tr.nasza{ background: rgb(186, 143, 80); }
+
+.table-mobile-scroll {
+	width: 100%;
+	overflow-x: auto;
+	overflow-y: visible;
+	-webkit-overflow-scrolling: touch;
+}
+
+.table-mobile-scroll .dataTables_wrapper {
+	min-width: 100%;
+}
+
+@media (max-width: 767px) {
+	.table-mobile-scroll {
+		margin-bottom: 15px;
+	}
+
+	.table-mobile-scroll table,
+	.table-mobile-scroll .dataTables_wrapper,
+	.table-mobile-scroll .dataTables_scrollHead,
+	.table-mobile-scroll .dataTables_scrollHead table,
+	.table-mobile-scroll .dataTables_scrollBody,
+	.table-mobile-scroll .dataTables_scrollBody table {
+		min-width: 640px;
+	}
+
+	.table-mobile-scroll th,
+	.table-mobile-scroll td,
+	.table-mobile-scroll .dataTables_scrollHead th,
+	.table-mobile-scroll .dataTables_scrollBody td {
+		white-space: nowrap;
+	}
+
+	.table-mobile-scroll .dataTables_scrollBody {
+		overflow-x: auto !important;
+		-webkit-overflow-scrolling: touch;
+	}
+}

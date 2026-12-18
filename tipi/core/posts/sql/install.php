@@ -1,0 +1,3 @@
+<?php
+
+// plik instalacyjny modułu ////////// 

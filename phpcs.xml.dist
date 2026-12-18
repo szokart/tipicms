@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<ruleset name="TIPIcms">
+    <description>TIPIcms coding standard for new PSR-4 code</description>
+    <file>src/Tipi</file>
+    <file>tests</file>
+    <rule ref="PSR12"/>
+</ruleset>

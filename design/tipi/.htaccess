@@ -1,0 +1,2 @@
+AddType image/webp .webp
+AddType image/avif .avif

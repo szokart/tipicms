@@ -1,0 +1,73 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+      - master
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  php:
+    name: PHP ${{ matrix.php }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        php: ['8.4', '8.5']
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: ${{ matrix.php }}
+          extensions: mbstring, pdo, pdo_mysql
+          coverage: none
+          tools: composer:v2
+
+      - name: Validate Composer
+        run: composer validate --strict
+
+      - name: Install dependencies
+        run: composer install --prefer-dist --no-interaction --no-progress
+
+      - name: PHP syntax lint
+        shell: bash
+        run: |
+          find sky src tipi/core tipiadmin/tipi/core -type f -name '*.php' -print0 \
+            | xargs -0 -n1 php -l
+
+      - name: PHP 8.5 deprecations
+        run: php scripts/ci/check-php85.php
+
+      - name: Core admin URL literals
+        run: php scripts/ci/check-admin-url-literals.php
+
+      - name: WCAG 3.2.0 regression gate
+        run: php sky/cli/wcag32.php --check --report-json=var/reports/wcag32.json --report-html=var/reports/wcag32.html
+
+      - name: Upload WCAG 3.2.0 report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: wcag32-report-php${{ matrix.php }}
+          path: |
+            var/reports/wcag32.json
+            var/reports/wcag32.html
+          if-no-files-found: ignore
+
+      - name: PHPStan
+        run: composer stan
+
+      - name: PHPUnit
+        run: composer test

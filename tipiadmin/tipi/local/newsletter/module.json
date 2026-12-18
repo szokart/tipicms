@@ -1,0 +1,19 @@
+{
+    "schema": 1,
+    "name": "newsletter",
+    "display_name": "Newsletter",
+    "description": "Kontakty, listy, szablony, kampanie i kolejka wysylkowa newslettera.",
+    "version": "1.2.0",
+    "requires": {
+        "tipicms": ">=3.7.0",
+        "php": ">=8.4"
+    },
+    "depends": [],
+    "panel_menu": {
+        "icon": "fa-envelope",
+        "sort": 55
+    },
+    "routes": [],
+    "author": "SzokArt",
+    "license": "GPL-3.0-or-later"
+}
