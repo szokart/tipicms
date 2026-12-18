@@ -50,7 +50,7 @@ final class CacheTest extends TestCase
 
     public function testApcuClearRemovesOnlyItsOwnPrefix(): void
     {
-        if (!function_exists('apcu_store') || filter_var(ini_get('apc.enabled'), FILTER_VALIDATE_BOOL) === false) {
+        if (!function_exists('apcu_enabled') || !apcu_enabled()) {
             self::markTestSkipped('APCu nie jest aktywne w PHP uruchamiajacym testy.');
         }
 

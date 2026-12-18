@@ -83,6 +83,7 @@ class ApcuCache implements CacheInterface
         return function_exists('apcu_fetch')
             && function_exists('apcu_store')
             && function_exists('apcu_exists')
-            && filter_var(ini_get('apc.enabled'), FILTER_VALIDATE_BOOL) !== false;
+            && function_exists('apcu_enabled')
+            && apcu_enabled();
     }
 }

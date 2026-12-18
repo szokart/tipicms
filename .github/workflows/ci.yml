@@ -25,13 +25,14 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Setup PHP
         uses: shivammathur/setup-php@v2
         with:
           php-version: ${{ matrix.php }}
-          extensions: mbstring, pdo, pdo_mysql
+          extensions: mbstring, pdo, pdo_mysql, pdo_sqlite, apcu
+          ini-values: apc.enable_cli=1
           coverage: none
           tools: composer:v2
 
@@ -58,7 +59,7 @@ jobs:
 
       - name: Upload WCAG 3.2.0 report
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: wcag32-report-php${{ matrix.php }}
           path: |
