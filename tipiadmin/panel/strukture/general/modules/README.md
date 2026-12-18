@@ -8,7 +8,6 @@ tipiadmin/panel/strukture/general/modules/
 ├── index.php               # Lista modułów (widok główny)
 ├── info.php                # Szczegółowe informacje o module
 ├── install_menu.php        # Skrypt instalacji pozycji menu
-├── menu.sql               # Zapytanie SQL do dodania menu
 ├── README.md              # Ta dokumentacja
 └── plus/
     ├── head.php           # Zasoby CSS
